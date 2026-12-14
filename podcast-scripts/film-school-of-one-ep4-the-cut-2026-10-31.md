@@ -8,7 +8,7 @@
 
 ---
 
-*[MUSIC - INTRO: Warm, lo-fi guitar loop. The soft click-whirr of an old film projector underneath.]*
+[MUSIC - INTRO]
 
 ## INTRO
 
@@ -17,8 +17,6 @@
 [HOST] There's a saying that a film is written three times: once on the page, once on set, and once in the edit. And for the solo filmmaker, the third time matters most. On set, you're juggling a camera, a microphone, the light, and your own performance. In the edit, it's quiet. You have time. You can fix things, find things, and sometimes discover that the film you actually shot is better than the one you planned.
 
 [HOST] [playfully] Today: a man, a bowl of soup, and why editing is basically a magic trick performed on the audience's brain.
-
-*[MUSIC - FADE OUT]*
 
 ---
 
@@ -30,17 +28,17 @@
 
 [HOST] [curious] According to the story, audiences raved about the performance. In the soup version, they saw hunger. In the coffin version, deep grief. In the sofa version, desire. Same face. Same footage. The emotion was being *created by the cut* — by the audience connecting the two images themselves. (Source: Wikipedia — Kuleshov effect)
 
-[HOST] [playfully] Now, a little honesty, because this is a podcast that respects you. The original footage is lost, and the accounts we have come largely from Kuleshov and his colleague Vsevolod Pudovkin. Modern researchers have tried to recreate the experiment with mixed results — some found a clear effect, some found it was weaker than the legend says, and one study found that the music playing over the scene shaped people's reading of the face a lot. But the core idea has held up: **the context around a face changes how we read that face.**
+[HOST] [playfully] Now, a little honesty, because this is a podcast that respects you. The original footage is lost, and the accounts we have come largely from Kuleshov and his colleague Vsevolod Pudovkin. Modern researchers have tried to recreate the experiment with mixed results — some found a clear effect, some found it was weaker than the legend says, and one study found that the music playing over the scene shaped people's reading of the face a lot. But the core idea has held up: the context around a face changes how we read that face.
 
-[HOST] That's the whole secret of editing in one sentence. **Meaning lives between shots.** Shot A plus shot B creates a third idea that isn't in either one. A man looks up. Cut to a plane in the sky. You've told the audience he's looking at the plane — even if he was filmed in a different city, on a different day, looking at nothing. For a solo filmmaker who has to shoot everything in pieces, often days apart, this is your superpower.
+[HOST] That's the whole secret of editing in one sentence. Meaning lives between shots. Shot A plus shot B creates a third idea that isn't in either one. A man looks up. Cut to a plane in the sky. You've told the audience he's looking at the plane — even if he was filmed in a different city, on a different day, looking at nothing. For a solo filmmaker who has to shoot everything in pieces, often days apart, this is your superpower.
 
 ---
 
 ## SEGMENT 2 — The Rule of Six
 
-[HOST] [paper rustling] So when *should* you cut? Here's a framework from one of the greatest editors alive, Walter Murch — he cut *Apocalypse Now* and *The English Patient*, among others. In his little book *In the Blink of an Eye*, he lays out what he calls the **Rule of Six** — six things an ideal cut should satisfy, ranked by importance, with a weighting next to each. (Source: No Film School — Walter Murch's Rule of Six)
+[HOST] [paper rustling] So when *should* you cut? Here's a framework from one of the greatest editors alive, Walter Murch — he cut *Apocalypse Now* and *The English Patient*, among others. In his little book *In the Blink of an Eye*, he lays out what he calls the Rule of Six — six things an ideal cut should satisfy, ranked by importance, with a weighting next to each. (Source: No Film School — Walter Murch's Rule of Six)
 
-[HOST] Number one: **Emotion** — fifty-one percent. Is the cut true to how the audience should feel in this moment? Two: **Story** — twenty-three percent. Does the cut move the story forward? Three: **Rhythm** — ten percent. Does it happen at a moment that feels rhythmically right? Four: **Eye trace** — seven percent. Does it respect where the audience's eyes were looking on screen? Five: the **two-dimensional plane of the screen** — five percent. Basically, the 180-degree rule from Episode 2. And six: **three-dimensional space** — four percent. Do the positions of people in the room stay consistent?
+[HOST] Number one: Emotion — fifty-one percent. Is the cut true to how the audience should feel in this moment? Two: Story — twenty-three percent. Does the cut move the story forward? Three: Rhythm — ten percent. Does it happen at a moment that feels rhythmically right? Four: Eye trace — seven percent. Does it respect where the audience's eyes were looking on screen? Five: the two-dimensional plane of the screen — five percent. Basically, the 180-degree rule from Episode 2. And six: three-dimensional space — four percent. Do the positions of people in the room stay consistent?
 
 [HOST] [excited] Look at that weighting. Emotion alone is worth more than all the other five *combined*. Murch's point is: if you have to sacrifice something, sacrifice from the bottom of the list. A cut that breaks spatial continuity but *feels* right will work. A cut with perfect continuity that kills the emotion is a bad cut.
 
@@ -62,13 +60,13 @@
 
 [HOST] [clears throat] Now some practical tools.
 
-[HOST] **Cutting on action.** If you need to cut from a wide shot to a close-up of someone sitting down, don't cut before they move or after they've settled. Cut *in the middle* of the movement. Start the sit-down in the wide, finish it in the close-up. The audience's eye is following the motion, and the motion carries them right over the cut. They don't even see it. This is why, when you shoot, you should always overlap the action between angles — do the whole sit-down in both shots, so you have something to cut in the middle of.
+[HOST] Cutting on action. If you need to cut from a wide shot to a close-up of someone sitting down, don't cut before they move or after they've settled. Cut *in the middle* of the movement. Start the sit-down in the wide, finish it in the close-up. The audience's eye is following the motion, and the motion carries them right over the cut. They don't even see it. This is why, when you shoot, you should always overlap the action between angles — do the whole sit-down in both shots, so you have something to cut in the middle of.
 
-[HOST] **J-cuts and L-cuts.** These are named after how they look on an editing timeline. In a **J-cut**, the sound of the next shot starts *before* the picture does. You're still looking at a man staring out a window, and you start to hear a train whistle — then we cut to the train. The sound pulls you into the next scene. In an **L-cut**, it's the reverse: the picture changes, but the sound from the previous shot carries on underneath. In a conversation, you hear someone still talking while we've already cut to the other person's reaction.
+[HOST] J-cuts and L-cuts. These are named after how they look on an editing timeline. In a J-cut, the sound of the next shot starts *before* the picture does. You're still looking at a man staring out a window, and you start to hear a train whistle — then we cut to the train. The sound pulls you into the next scene. In an L-cut, it's the reverse: the picture changes, but the sound from the previous shot carries on underneath. In a conversation, you hear someone still talking while we've already cut to the other person's reaction.
 
 [HOST] [curious] Here's why that matters. In real life, we don't look at whoever's talking. We look at whoever's *interesting*. When you cut dialogue so the picture always switches exactly when the speaker switches, it feels like a tennis match — mechanical and flat. Push the cuts earlier or later than the dialogue with J- and L-cuts, and suddenly the scene breathes. It feels like real people listening to each other. Watch any good drama and you'll notice the picture almost never cuts exactly on the line.
 
-[HOST] And finally: **pacing.** Every shot has a moment where it's said everything it has to say. Cut too early and the audience feels rushed; too late and they feel bored. There's no formula, but here's a trick: watch your edit and notice where *you* get restless. That's usually where to cut. And then: cut ten percent more. [laughs] Every first cut is too long. Every single one.
+[HOST] And finally: pacing. Every shot has a moment where it's said everything it has to say. Cut too early and the audience feels rushed; too late and they feel bored. There's no formula, but here's a trick: watch your edit and notice where *you* get restless. That's usually where to cut. And then: cut ten percent more. [laughs] Every first cut is too long. Every single one.
 
 ---
 
@@ -76,13 +74,13 @@
 
 [HOST] [paper rustling] Homework. Open up your editor — DaVinci Resolve, or whatever you're using — and let's go.
 
-[HOST] **Exercise one: Your Own Kuleshov.** [ding] Film a five-second close-up of your own face, as neutral as you can make it, just looking slightly off-camera. Then film three separate shots of what you might be looking at: something delicious, something sad, something alarming. Cut your face against each one — face, object, face again. Show the three versions to a friend without explaining, and ask them what you were feeling. Bonus: try the same cut with three different music tracks under it.
+[HOST] Exercise one: Your Own Kuleshov. [ding] Film a five-second close-up of your own face, as neutral as you can make it, just looking slightly off-camera. Then film three separate shots of what you might be looking at: something delicious, something sad, something alarming. Cut your face against each one — face, object, face again. Show the three versions to a friend without explaining, and ask them what you were feeling. Bonus: try the same cut with three different music tracks under it.
 
-[HOST] **Exercise two: Three Genres, One Footage.** [ding] Shoot about three minutes of totally ordinary footage: you walking into a room, opening a cupboard, looking around, picking something up, leaving. Shoot it from several angles, with overlapping action. Then edit it three times: as a comedy, as a horror film, and as a romance. Change only the order, the length of the shots, the music and the sound effects. You'll discover that the edit has more control over genre than the footage does.
+[HOST] Exercise two: Three Genres, One Footage. [ding] Shoot about three minutes of totally ordinary footage: you walking into a room, opening a cupboard, looking around, picking something up, leaving. Shoot it from several angles, with overlapping action. Then edit it three times: as a comedy, as a horror film, and as a romance. Change only the order, the length of the shots, the music and the sound effects. You'll discover that the edit has more control over genre than the footage does.
 
-[HOST] **Exercise three: The Invisible Cut.** [ding] Shoot yourself doing one continuous action — standing up from a chair and walking out of a door — from two angles, a wide and a medium, with the whole action repeated in both. Then cut between them *on the action*, three times. Your goal is that nobody watching can spot where the cuts are. Play it to someone and ask them how many shots there were.
+[HOST] Exercise three: The Invisible Cut. [ding] Shoot yourself doing one continuous action — standing up from a chair and walking out of a door — from two angles, a wide and a medium, with the whole action repeated in both. Then cut between them *on the action*, three times. Your goal is that nobody watching can spot where the cuts are. Play it to someone and ask them how many shots there were.
 
-[HOST] **Exercise four: The Conversation Re-cut.** [ding] Go back to your Solo Conversation from Episode 2. Re-edit it using J-cuts and L-cuts — hold on the listener's face while the other character's line plays out, and let the next line start before you cut to the speaker. Compare it to your first version. Then go back to your thirty Daily Seconds — you should have most of a month by now — and re-cut those, too, with everything you've learned.
+[HOST] Exercise four: The Conversation Re-cut. [ding] Go back to your Solo Conversation from Episode 2. Re-edit it using J-cuts and L-cuts — hold on the listener's face while the other character's line plays out, and let the next line start before you cut to the speaker. Compare it to your first version. Then go back to your thirty Daily Seconds — you should have most of a month by now — and re-cut those, too, with everything you've learned.
 
 ---
 
@@ -114,13 +112,11 @@
 
 [HOST] Hold the shot. Then cut ten percent. See you next time.
 
-*[MUSIC - OUTRO: The guitar loop returns, the projector clicks off.]*
+[MUSIC - OUTRO]
 
 ---
 
-## Episode Metadata
-
-**Sources:**
+## Sources
 - Wikipedia — Kuleshov effect (https://en.wikipedia.org/wiki/Kuleshov_effect)
 - University of Leeds, Facing the Mind — The Kuleshov effect (https://facingthemind.leeds.ac.uk/face-as-window/the-kuleshov-effect/)
 - No Film School — 6 'Rules' for Good Cutting According to Oscar-Winning Editor Walter Murch (https://nofilmschool.com/2016/11/6-rules-good-cutting-according-oscar-winning-editor-walter-murch)
